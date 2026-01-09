@@ -1,0 +1,14 @@
+# 가상환경
+.venv/
+env/
+venv/
+
+# 데이터셋 (CIFAR-10)
+data/
+
+# 캐시 폴더
+__pycache__/
+*.pyc
+
+# Jupyter outputs (만약 쓸 경우)
+.ipynb_checkpoints/
